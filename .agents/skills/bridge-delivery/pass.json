@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "locked": 123456789,
+    "fee": 100,
+    "src_decimals": 8,
+    "dst_decimals": 6,
+    "recipient": "userA"
+  },
+  "observed": {
+    "received": 1234566,
+    "recipient": "userA"
+  }
+}

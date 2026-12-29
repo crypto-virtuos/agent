@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "viewport": 390,
+    "scroll_width": 402,
+    "left": 307,
+    "right": 402
+  },
+  "observed": {
+    "overflow": true,
+    "inside": false
+  }
+}

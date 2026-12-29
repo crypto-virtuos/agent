@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "keys": [
+      "k1",
+      "k1"
+    ],
+    "created_id": "order1"
+  },
+  "observed": {
+    "ids": [
+      "order1",
+      "order1"
+    ],
+    "records": 1,
+    "events": 1
+  }
+}

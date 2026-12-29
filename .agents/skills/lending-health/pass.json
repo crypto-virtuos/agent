@@ -1,0 +1,19 @@
+{
+  "inputs": {
+    "collateral": [
+      [
+        1000,
+        8000
+      ],
+      [
+        500,
+        7000
+      ]
+    ],
+    "debt": 1150
+  },
+  "observed": {
+    "health_bps": 10000,
+    "at_risk": false
+  }
+}

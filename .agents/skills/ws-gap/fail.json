@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "last": 10,
+    "first": 14,
+    "snapshot": 15,
+    "buffer": [
+      14,
+      15,
+      16,
+      17
+    ]
+  },
+  "observed": {
+    "last_applied": 14,
+    "synced": true
+  }
+}

@@ -1,4 +1,10 @@
-# AI Fullstack Labs
+# Agent 工作流 · 全栈开发与测试
+
+[**测试工作流目录**](qa/index.md) · [第一次运行](qa/README.md) · [钱包切链](.agents/skills/wallet-network/SKILL.md) · [充值确认](.agents/skills/deposit-confirmations/SKILL.md) · [跨链到账](.agents/skills/bridge-delivery/SKILL.md)
+
+15 个 Web3 场景和 4 个通用测试场景分别提供独立 Skill、正反样例、Python 校验和手动 Actions 入口。默认离线运行。
+
+## AI Fullstack Labs
  
 **基于 Next.js、Go 和 OpenAPI 的 AI 自动化全栈开发实践工程。**
 

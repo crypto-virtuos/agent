@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "initial": 500,
+    "spent": [
+      125,
+      75
+    ]
+  },
+  "observed": {
+    "onchain": 300,
+    "display": 300
+  }
+}

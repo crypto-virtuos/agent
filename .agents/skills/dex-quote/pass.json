@@ -1,0 +1,11 @@
+{
+  "inputs": {
+    "reserve_in": 10000,
+    "reserve_out": 20000,
+    "amount": 1000,
+    "fee_bps": 30
+  },
+  "observed": {
+    "quote": 1813
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "inputs": {
+    "provider_error": 4001
+  },
+  "observed": {
+    "new_sessions": 0,
+    "busy": false,
+    "retry": true
+  }
+}

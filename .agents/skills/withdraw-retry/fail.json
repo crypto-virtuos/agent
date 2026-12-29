@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "request_ids": [
+      "w1",
+      "w1"
+    ],
+    "settled": true,
+    "net": 990,
+    "fee": 10
+  },
+  "observed": {
+    "debit": 2000,
+    "transfers": 2,
+    "frozen": 0
+  }
+}

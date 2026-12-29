@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "final_state": "refunded",
+    "locked": 2500,
+    "nonrefundable": 12
+  },
+  "observed": {
+    "refunds": 1,
+    "returned": 2488,
+    "deliveries": 1
+  }
+}

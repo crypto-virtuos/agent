@@ -1,0 +1,11 @@
+{
+  "inputs": {
+    "assets_before": 300,
+    "shares_before": 200,
+    "deposit": 10
+  },
+  "observed": {
+    "minted": 7,
+    "user_delta": 6
+  }
+}

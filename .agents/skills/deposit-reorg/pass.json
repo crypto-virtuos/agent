@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "original": "block-A",
+    "canonical": "block-B",
+    "reappeared": false,
+    "amount": 700
+  },
+  "observed": {
+    "pending": 0,
+    "available_delta": 0
+  }
+}

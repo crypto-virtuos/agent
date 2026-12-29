@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "events": [
+      "1",
+      "137"
+    ],
+    "balances": {
+      "1": 120,
+      "137": 8
+    }
+  },
+  "observed": {
+    "chain": "137",
+    "balance": 120
+  }
+}

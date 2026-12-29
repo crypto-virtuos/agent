@@ -1,0 +1,11 @@
+{
+  "inputs": {
+    "status": 0,
+    "gas_used": 45000,
+    "effective_price": 2000000000
+  },
+  "observed": {
+    "native_delta": -90000000000000,
+    "token_delta": 0
+  }
+}

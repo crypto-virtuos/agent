@@ -1,0 +1,29 @@
+name: QA · 钱包切链
+on:
+  workflow_dispatch:
+    inputs:
+      sample:
+        description: 选择样例，fail 应返回失败
+        type: choice
+        options: ["pass", "fail"]
+        default: "pass"
+        required: true
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: 钱包切链
+        env:
+          SAMPLE: ${{ inputs.sample }}
+        run: |
+          case "$SAMPLE" in
+            pass) python3 qa/run.py wallet-network ;;
+            fail) python3 qa/run.py wallet-network --negative ;;
+            *) exit 2 ;;
+          esac

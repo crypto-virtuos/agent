@@ -1,0 +1,21 @@
+{
+  "inputs": {
+    "accounts": [
+      "bob"
+    ],
+    "positions": {
+      "alice": [
+        "p1"
+      ],
+      "bob": [
+        "p2"
+      ]
+    }
+  },
+  "observed": {
+    "account": "bob",
+    "positions": [
+      "p1"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "block": 100,
+    "head": 104,
+    "required": 6,
+    "amount": 300
+  },
+  "observed": {
+    "confirmations": 5,
+    "available_delta": 300
+  }
+}

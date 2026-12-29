@@ -1,0 +1,11 @@
+{
+  "inputs": {
+    "quote": 10000,
+    "bps": 50,
+    "output": 9949
+  },
+  "observed": {
+    "min_out": 9950,
+    "within_limit": true
+  }
+}
